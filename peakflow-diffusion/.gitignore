@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+data/*
+!data/README.md
+outputs/*
+!outputs/.gitkeep
+*.npz
+*.pt
+*.pth
